@@ -12,3 +12,5 @@ We are going to learn a few elements of markdown
 | 003 | Ankana | B00069 |
 
 ## How to upload an Image
+
+![hotel](https://github.com/Pritis12/markdown-67class/blob/main/FB_IMG_1597499529124.jpg)
