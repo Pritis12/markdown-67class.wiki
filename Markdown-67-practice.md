@@ -5,7 +5,7 @@
 
 [A link to my Course Page](#A-link-to-my-Course-Page)
 
-[How to upload an Image](How-to-upload-an-Image)
+[How to upload an Image](#How-to-upload-an-Image)
 
 
 
