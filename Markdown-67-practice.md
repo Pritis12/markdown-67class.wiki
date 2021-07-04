@@ -1,3 +1,16 @@
+# Table of content
+[Welcome to the markdown-67class Wiki](#Welcome-to-the-markdown-67-class-Wiki)
+
+[How to create a Table](#How-to-create-a-Table)
+
+[A link to my Course Page](#A-link-to-my-Course-Page)
+
+[How to upload an Image](How-to-upload-an-Image)
+
+
+
+
+
 # Welcome to the markdown-67class Wiki
 # This is a markdown practice
 
@@ -31,5 +44,7 @@ Adding internet image
 
 Send us an email on the following email address
 
-[Send an email on](mailto:priti12suvarna@gmail.com)
+[Send an email to Preeti](mailto:priti12suvarna@gmail.com)
+
+
 
